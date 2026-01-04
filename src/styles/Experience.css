@@ -1,0 +1,23 @@
+@media screen and (min-width : 1024px) {
+
+
+  .Experience {
+    margin: 0 auto;
+    padding: 12vh 12vw;
+    color: white;
+  }
+
+  .Experiences {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto;
+    gap: 10vw;
+  }
+
+  .Experience h3 {
+    color: rgba(255, 255, 255, 0.712);
+    font-weight: 200;
+  }
+
+
+}

@@ -1,0 +1,35 @@
+import '../styles/Footer.css'
+import Linkedin from "../assets/linkedin.svg"
+import Facebook from "../assets/facebook.svg"
+import Form from './Form'
+
+function Footer() {
+    return (
+        <footer id='contact'>
+            <div className='Quick-id'>
+                <h2>COORDONNÉES</h2>
+                <div className='item'>
+                    <p className='title'>PHONE</p>
+                    <p className='details'>+213-782-188-032</p>
+                </div>
+                <div className='item'>
+                    <p className='title'>EMAIL</p>
+                    <p className='details'>ghebghoub.abdelmalek@gmail.com</p>
+                </div>
+                <div className='item'>
+                    <p className='title'>RÉSEAUX SOCIAUX</p>
+                    <span className='Logos'>
+                        <img src={Linkedin} alt="Linkedin Logo" className='Linkedin' />
+                        <img src={Facebook} alt="Facebook Logo" className='facebook' />
+                    </span>
+                </div>
+            </div>
+            <div className='Contact'>
+                <h2>CONTACT</h2>
+                <Form></Form>
+            </div>
+        </footer>
+    )
+}
+
+export default Footer

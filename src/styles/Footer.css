@@ -1,0 +1,33 @@
+@media screen and (min-width : 1024px) {
+
+
+    footer {
+        display: flex;
+        background-color: #f5f5f5;
+        justify-content: space-around;
+        align-items: stretch;
+        padding: 12vh 0;
+    }
+
+
+    .quick-id {
+        display: grid;
+        row-gap: 1rem;
+    }
+
+    .item {
+        display: grid;
+        grid-template-columns: 13vw 1fr;
+        align-items: center;
+        column-gap: 2rem;
+    }
+
+    .item .title {
+        font-weight: 800;
+        font-size: small;
+    }
+
+    .item .details {
+        font-size: small;
+    }
+}

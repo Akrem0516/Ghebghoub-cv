@@ -1,0 +1,56 @@
+.Hero {
+    text-align: center;
+}
+
+
+
+
+
+@media screen and (min-width : 1024px) {
+
+
+
+    .Hero h1 {
+        font-size: 4rem;
+        color: white;
+    }
+
+    .Hero h2 {
+        font-size: 2rem;
+        font-weight: 200;
+        color: rgba(255, 255, 255, 0.712);
+        margin: 0;
+    }
+
+    .Hero h3 {
+        font-size: 1.5rem;
+        color: rgba(255, 255, 255, 0.856);
+        margin: 5px;
+    }
+
+
+    .Hero img {
+        width: 250px;
+        height: 250px;
+        background-color: #f5f5f5;
+        border-radius: 50%;
+        object-fit: cover;
+        margin-top: 50px;
+        border: solid 5px #f5f5f5;
+    }
+
+
+
+
+
+    .Hero {
+        margin-top: 150px;
+        height: 380px;
+    }
+
+
+
+
+
+
+}
