@@ -3,9 +3,9 @@ import Linkedin from "../assets/linkedin.svg"
 import Facebook from "../assets/facebook.svg"
 import Form from './Form'
 
-function Footer() {
+function Footer({ globalHidden }) {
     return (
-        <footer id='contact'>
+        <footer id='contact' className={globalHidden ? 'Hide' : ''}>
             <div className='Quick-id'>
                 <h2>COORDONNÉES</h2>
                 <div className='item'>

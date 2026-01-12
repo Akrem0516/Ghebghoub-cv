@@ -1,8 +1,8 @@
 import "../styles/Skills.css"
 
-function Skills() {
+function Skills({ globalHidden }) {
     return (
-        <div className="Skills" id="skills">
+        <div className={`Skills ${globalHidden ? 'Hide' : ''}`} id="skills">
             <h2>COMPÉTENCES</h2>
             <div className="SkillsSection">
                 <div>

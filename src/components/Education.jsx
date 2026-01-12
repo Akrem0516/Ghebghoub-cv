@@ -2,9 +2,9 @@ import "../styles/Education.css"
 
 
 
-function Education() {
+function Education({ globalHidden }) {
     return (
-        <div className="Education" id="education">
+        <div className={`Education ${globalHidden ? 'Hide' : ''}`} id="education">
             <h2>ÉDUCATION</h2>
             <div>
                 <div>

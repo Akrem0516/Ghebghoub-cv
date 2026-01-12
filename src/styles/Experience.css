@@ -1,4 +1,27 @@
-@media screen and (min-width : 1024px) {
+@media screen and (max-width : 833px) {
+  .Experience {
+    margin: 0 auto;
+    padding: 6vh 3vw;
+    color: white;
+  }
+
+  .Experiences {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .Experience h3 {
+    color: rgba(255, 255, 255, 0.712);
+    font-weight: 200;
+    margin: 0;
+  }
+}
+
+
+
+
+@media screen and (min-width : 833px) {
 
 
   .Experience {

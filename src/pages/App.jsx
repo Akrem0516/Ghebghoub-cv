@@ -15,6 +15,10 @@ function App() {
   const toggleMenu = () => {
     setMenuOpen(!menuOpen);
   };
+  const linkClicked = () => {
+    setMenuOpen(false);
+    setGlobalHidden(false);
+  };
 
   return (
     <div className="App">
@@ -24,15 +28,16 @@ function App() {
           globalHidden={globalHidden}
           toggleMenu={toggleMenu}
           menuOpen={menuOpen}
+          linkClicked={linkClicked}
         ></Header>
-        <Hero></Hero>
+        <Hero globalHidden={globalHidden}></Hero>
       </div>
-      <About></About>
-      <Experience id="exp"></Experience>
-      <Education id="education"></Education>
-      <Skills id="skills"></Skills>
-      <Footer id="contact"></Footer>
-      <p className='copyright'>Copyright © Mezouri 2025</p>
+      <About globalHidden={globalHidden} ></About>
+      <Experience id="exp" globalHidden={globalHidden} ></Experience>
+      <Education id="education" globalHidden={globalHidden} ></Education>
+      <Skills id="skills" globalHidden={globalHidden} ></Skills>
+      <Footer id="contact" globalHidden={globalHidden} ></Footer>
+      <p className='copyright' >Copyright © Mezouri 2025</p>
     </div>
   );
 }

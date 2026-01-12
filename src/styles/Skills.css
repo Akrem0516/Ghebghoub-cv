@@ -1,4 +1,65 @@
-@media screen and (min-width : 1024px) {
+@media screen and (max-width : 833px) {
+    .Skills {
+        margin: 0 auto;
+        padding: 6vh 3vw;
+        color: white;
+    }
+
+    .Skills h3 {
+        color: rgba(255, 255, 255, 0.712);
+        font-weight: 200;
+    }
+
+
+    .Programmes div {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(60px, 1fr));
+        gap: 1rem;
+    }
+
+
+    .Programmes h3 {
+        margin: 0;
+    }
+
+    .Programmes p {
+        width: 70px;
+        height: 70px;
+        text-align: center;
+        align-content: center;
+        background-color: #e9fdff;
+        color: black;
+        border-radius: 50px;
+        font-size: small;
+    }
+
+    .Languages div {
+        display: flex;
+        gap: 20px;
+    }
+
+    .Languages h3 {
+        margin: 0;
+    }
+
+    .Languages p {
+        width: 70px;
+        height: 70px;
+        text-align: center;
+        align-content: center;
+        background-color: #e9fdff;
+        color: black;
+        border-radius: 50px;
+        font-size: small;
+    }
+}
+
+
+
+
+
+
+@media screen and (min-width : 833px) {
 
 
 

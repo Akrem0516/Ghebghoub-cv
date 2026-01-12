@@ -5,9 +5,9 @@ import '../styles/Experience.css'
 
 
 
-function Experience({ id }) {
+function Experience({ id, globalHidden }) {
     return (
-        <div className="Experience" id='exp'>
+        <div className={`Experience ${globalHidden ? 'Hide' : ''}`} id='exp'>
             <h2>EXPÉRIENCE</h2>
             <div className='Experiences'>
                 <div>
