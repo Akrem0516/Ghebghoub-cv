@@ -4,6 +4,12 @@ import Facebook from "../assets/facebook.svg"
 import Form from './Form'
 
 function Footer({ globalHidden }) {
+    const LinkToFacebook = () => {
+        window.open('https://www.facebook.com/ghebghoub09', "_blank")
+    }
+    const LinkToLinkedin = () => {
+        window.open('https://www.linkedin.com/in/ghebghoub-abdelmalek/', '_blank');
+    }
     return (
         <footer id='contact' className={globalHidden ? 'Hide' : ''}>
             <div className='Quick-id'>
@@ -19,8 +25,8 @@ function Footer({ globalHidden }) {
                 <div className='item'>
                     <p className='title'>RÉSEAUX SOCIAUX</p>
                     <span className='Logos'>
-                        <img src={Linkedin} alt="Linkedin Logo" className='Linkedin' />
-                        <img src={Facebook} alt="Facebook Logo" className='facebook' />
+                        <img src={Linkedin} alt="Linkedin Logo" onClick={LinkToLinkedin} className='Linkedin' />
+                        <img src={Facebook} alt="Facebook Logo" onClick={LinkToFacebook} className='facebook' />
                     </span>
                 </div>
             </div>
